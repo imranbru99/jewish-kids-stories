@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1e40af"/>
+  <text x="70" y="140" fill="#fff" font-family="Georgia, serif" font-size="48">Midrashkids</text>
+  <text x="70" y="210" fill="#fff" font-family="Georgia, serif" font-size="24">Judaism</text>
+  <text x="70" y="280" fill="#fff" font-family="Georgia, serif" font-size="20">Midrashkids holds a story for children, the holiday or parasha it belongs to, </text>
+  <rect x="720" y="60" width="480" height="600" rx="36" fill="#0f172a"/>
+  <rect x="760" y="160" width="400" height="110" rx="16" fill="#fff"/><text x="784" y="200" fill="#64748b" font-family="Georgia, serif" font-size="16">Story</text><text x="784" y="238" fill="#0f172a" font-family="Georgia, serif" font-size="22">Story 1</text><rect x="760" y="284" width="400" height="110" rx="16" fill="#fff"/><text x="784" y="324" fill="#64748b" font-family="Georgia, serif" font-size="16">Holiday or parasha</text><text x="784" y="362" fill="#0f172a" font-family="Georgia, serif" font-size="22">Holiday or parasha 2</text><rect x="760" y="408" width="400" height="110" rx="16" fill="#fff"/><text x="784" y="448" fill="#64748b" font-family="Georgia, serif" font-size="16">Age</text><text x="784" y="486" fill="#0f172a" font-family="Georgia, serif" font-size="22">10to12</text><rect x="760" y="532" width="400" height="110" rx="16" fill="#fff"/><text x="784" y="572" fill="#64748b" font-family="Georgia, serif" font-size="16">Told</text><text x="784" y="610" fill="#0f172a" font-family="Georgia, serif" font-size="22">2026-12-05</text>
+</svg>
